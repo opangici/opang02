@@ -295,8 +295,6 @@ https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
 
 ======================================================================
 
-
-
 #EXTINF:-1 group-title="Free", INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
@@ -598,19 +596,19 @@ https://dsgtq5sngxkde.cloudfront.net/rockent/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/rockaction/index.m3u8
 
-#EXTINF:-1 group-title="SHAREEXT@ LIVE TV" ,HBO (xcpro)
+#EXTINF:-1 group-title="Free",HBO (xcpro)
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjl6miUTk4Op-1ICovtRj1U
 
-#EXTINF:-1 group-title="SHAREEXT@ LIVE TV",HBO Hits (xcpro)
+#EXTINF:-1 group-title="Free",HBO Hits (xcpro)
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpc-1t4LEeLQyxZHCIGw1Rg
 
-#EXTINF:-1 group-title="SHAREEXT@ LIVE TV" ,HBO Family (xcpro)
+#EXTINF:-1 group-title="Free",HBO Family (xcpro)
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnhsDDLoK-u_CBVwGp6kuYFg
 
-#EXTINF:-1 group-title="SHAREEXT@ LIVE TV" ,HBO Signature (xcpro)
+#EXTINF:-1 group-title="Free" ,HBO Signature (xcpro)
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpGOBCsRf05KwaGURH4ypWY
 
-#EXTINF:-1 group-title="SHAREEXT@ LIVE TV" ,Cinemax (xcpro)
+#EXTINF:-1 group-title="Free" ,Cinemax (xcpro)
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnhqqMpmYPFWbRhQtJe7Wp6M
 
 #EXTINF:-1 group-title="Free",Hits Movies
