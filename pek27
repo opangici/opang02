@@ -292,6 +292,21 @@ https://live.salira.tv/p/3870/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/f0PCXs1/Madu-TV.png" group-title="TV",Madu TV 
 https://re1.siar.us/madutv/hd720/playlist.m3u8
 
+#EXTINF:-1 group-title="TV" ,HBO
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjl6miUTk4Op-1ICovtRj1U
+
+#EXTINF:-1 group-title="TV",HBO Hits
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpc-1t4LEeLQyxZHCIGw1Rg
+
+#EXTINF:-1 group-title="TV" ,HBO Family
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnhsDDLoK-u_CBVwGp6kuYFg
+
+#EXTINF:-1 group-title="TV" ,HBO Signature
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpGOBCsRf05KwaGURH4ypWY
+
+#EXTINF:-1 group-title="TV" ,Cinemax
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnhqqMpmYPFWbRhQtJe7Wp6M
+
 #EXTINF:-1 group-title="TV",Rock Ent
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
